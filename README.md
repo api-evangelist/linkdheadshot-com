@@ -64,9 +64,9 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-LinkdHeadshot.com is a company surfaced via the API Evangelist harvest backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.
+LinkdHeadshot.com provides an online service that creates professional CV photos. Users can upload a portrait, and the platform automatically removes backgrounds, adjusts lighting, and formats the image to meet country‑specific size requirements for job applications. The tool is free for basic checks and offers paid credits for higher‑resolution outputs. It integrates with a remote MCP server for processing and supports API key authentication for developers.
 
-**Areas:** Company · CV · Photo · Resume · AI
+**Areas:** Company · CV · Photo · Resume · API
 
 ## LinkdHeadshot.com on APIs.io
 
@@ -74,7 +74,7 @@ Everything profiled for LinkdHeadshot.com is published on APIs.io rather than in
 
 ### APIs (1)
 
-- [LinkdHeadshot API](https://apis.io/apis/linkdheadshot-com/linkdheadshot-api/) — Provides headshot generation with credit-based pricing.
+- [LinkdHeadshot API](https://apis.io/apis/linkdheadshot-com/linkdheadshot-api/) — Provides endpoints for generating professional CV photos via a remote MCP server. Documentation and pricing are available at the pricing page.
 
 ### Published properties
 
@@ -105,18 +105,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 20.1** — emerging · rubric 0.27.0 · scored 2026-12-07
+**Kin Score 18.8** — emerging · rubric 0.30.0 · scored 2026-12-07
 
 | Facet | Score |
 |---|---|
-| Discoverability | 48.2 |
+| Discoverability | 64.3 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
 | Operational transparency | 0.0 |
 | Developer ergonomics | 14.3 |
-| Access clarity | 60.0 |
+| Access clarity | 48.5 |
 
-**Agent readiness 21.8** — agent-aware
+**Agent readiness 24.2** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -131,7 +131,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Rate Limit Signal | — |
 | Event Surface Described | — |
 | Agent Skills | — |
-| Well Known Catalog | — |
+| Well Known Catalog | yes |
 | Consent Identity | — |
 | Agent Card | — |
 | Dry Run Mode | — |
@@ -142,8 +142,12 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Pagination Ratio | na |
 | Operation Distinctiveness | na |
 | MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 18.2** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 13.7** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/linkdheadshot-com/](https://apis.io/providers/linkdheadshot-com/).
 
